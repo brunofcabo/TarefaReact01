@@ -1,0 +1,18 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-family: "Alata", sans-serif;
+    line-height: 100%;
+}
+
+html, body{
+  background-color: #00274F;
+}
+
+.container{
+  display: flex;
+  flex-direction: row;
+  padding-top: 50px;
+  justify-content: center;
+}
